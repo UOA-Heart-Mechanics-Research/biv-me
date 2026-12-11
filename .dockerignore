@@ -1,0 +1,15 @@
+.git
+.idea
+.venv
+build
+**/__pycache__
+**/.ipynb_checkpoints
+**/*.egg-info
+# Local pyezzi build artefacts (rebuilt in the image)
+src/pyezzi/pyezzi/*.c
+src/pyezzi/pyezzi/*.so
+# Weights are downloaded and verified during the build (see Dockerfile)
+src/bivme/preprocessing/dicom/models
+# Outputs of local runs
+demo/processing
+demo/*/test-run
